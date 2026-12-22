@@ -1,0 +1,10 @@
+{
+  "name": "in.wizveda.toolkit",
+  "version": "0.1.0-preview.1",
+  "displayName": "Wizveda Unity Developer Toolkit",
+  "description": "Small reusable tools for Unity games, with a playable wave demonstration.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {"name":"Wizveda Technologies Pvt Ltd"},
+  "dependencies": {"com.unity.modules.audio":"1.0.0","com.unity.modules.jsonserialize":"1.0.0","com.unity.modules.ui":"1.0.0","com.unity.modules.physics":"1.0.0"}
+}
